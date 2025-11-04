@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laufey's Musical Style</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Sailing+Club&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Inter', Arial, sans-serif;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    .stars {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .star {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      background: white;
+      border-radius: 50%;
+      box-shadow: 0 0 3px white;
+      animation: twinkle 3s infinite;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+
+    nav {
+      position: relative;
+      z-index: 100;
+    }
+
+    .page-header, .music-section {
+      position: relative;
+      z-index: 10;
+    }
+
+    .laufey-font {
+      font-family: 'Sailing Club', cursive;
+      letter-spacing: 0.05em;
+    }
+
+    .page-header {
+      text-align: center;
+      padding-top: 100px;
+      margin-bottom: 50px;
+    }
+
+    .page-header h1 {
+      font-family: 'Sailing Club', cursive;
+      font-size: 3rem;
+      color: #fff;
+    }
+
+    .intro-text {
+      max-width: 700px;
+      margin: 0 auto 20px;
+      color: #ddd;
+      font-size: 1.1rem;
+    }
+
+    .music-section {
+      max-width: 600px;
+      margin: 0 auto 60px;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .vinyl-container {
+      width: 350px;
+      height: 350px;
+      margin: 30px auto;
+      position: relative;
+    }
+
+    .vinyl {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+    }
+
+    .vinyl.spinning {
+      animation: spin 3s linear infinite;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .song-title {
+      font-family: 'Sailing Club', cursive;
+      font-size: 1.5rem;
+      margin-top: 15px;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+    .style-info {
+      max-width: 500px;
+      margin: 20px auto;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.7);
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="stars" id="starsContainer"></div>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand laufey-font" href="home.html">Lauvers Love Laufey</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="home.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="background.html" class="nav-link">Background</a></li>
+          <li class="nav-item"><a href="style.html" class="nav-link active">Musical Style</a></li>
+          <li class="nav-item"><a href="influences.html" class="nav-link">Influences</a></li>
+          <li class="nav-item"><a href="getTheAlbum.html" class="nav-link">Get The Albums!</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <h1>Laufey's Musical Style</h1>
+    <p class="intro-text">Listen to these tracks to experience Laufey's unique blend of jazz, pop, and classical influences.</p>
+  </div>
+
+  <section class="music-section">
+    <div class="vinyl-container">
+      <img src="images/vinyl1.webp" alt="Vinyl Record" class="vinyl" id="vinyl1">
+    </div>
+    <p class="song-title">From The Start</p>
+    
+    <div class="style-info">
+      <p>A jazz-pop ballad with soft vocals and romantic lyrics. This song showcases Laufey's ability to blend vintage jazz elements with modern pop sensibility.</p>
+    </div>
+
+    <audio id="audio1" controls controlsList="nodownload noplaybackrate">
+      <source src="VidAndAudio/fromTheStart.MP3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </section>
+
+  <section class="music-section">
+    <div class="vinyl-container">
+      <img src="images/vinyl2.webp" alt="Vinyl Record" class="vinyl" id="vinyl2">
+    </div>
+    <p class="song-title">Dreamer</p>
+    
+    <div class="style-info">
+      <p>A dreamy, orchestral piece with classical influences. Her cello training shines through in the lush string arrangements and emotional depth.</p>
+    </div>
+
+    <audio id="audio2" controls controlsList="nodownload noplaybackrate">
+      <source src="VidAndAudio/dreamer.MP3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </section>
+
+  <section class="music-section">
+    <div class="vinyl-container">
+      <img src="images/vinyl3.webp" alt="Vinyl Record" class="vinyl" id="vinyl3">
+    </div>
+    <p class="song-title">Valentine</p>
+    
+    <div class="style-info">
+      <p>A tender love song with intimate vocals and gentle piano. This track exemplifies Laufey's signature style of nostalgic romance and jazzy undertones.</p>
+    </div>
+
+    <audio id="audio3" controls controlsList="nodownload noplaybackrate">
+      <source src="VidAndAudio/valentine.MP3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </section>
+
+  <script>
+    // twinkling stars effect
+    const starsContainer = document.getElementById('starsContainer');
+    for (let i = 0; i < 100; i++) {
+      const star = document.createElement('div');
+      star.className = 'star';
+      star.style.left = Math.random() * 100 + '%';
+      star.style.top = Math.random() * 100 + '%';
+      star.style.animationDelay = Math.random() * 3 + 's';
+      starsContainer.appendChild(star);
+    }
+
+    // vinyl spinning effect
+    const audio1 = document.getElementById('audio1');
+    const vinyl1 = document.getElementById('vinyl1');
+    
+    const audio2 = document.getElementById('audio2');
+    const vinylRecord2 = document.getElementById('vinyl2');
+
+    const song3 = document.getElementById('audio3');
+    const vinyl3 = document.getElementById('vinyl3');
+
+    audio1.addEventListener('play', function() {
+      vinyl1.classList.add('spinning');
+    });
+    audio1.addEventListener('pause', function() {
+      vinyl1.classList.remove('spinning');
+    });
+    audio1.addEventListener('ended', function() {
+      vinyl1.classList.remove('spinning');
+    });
+
+    audio2.addEventListener('play', function() {
+      vinylRecord2.classList.add('spinning');
+    });
+
+    audio2.addEventListener('pause', function() {
+      vinylRecord2.classList.remove('spinning');
+    });
+
+    audio2.addEventListener('ended', function() {
+      vinylRecord2.classList.remove('spinning');
+    });
+
+    song3.addEventListener('play', function() {
+      vinyl3.classList.add('spinning');
+    });
+    song3.addEventListener('pause', function() {
+      vinyl3.classList.remove('spinning');
+    });
+    song3.addEventListener('ended', function() {
+      vinyl3.classList.remove('spinning');
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
